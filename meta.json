@@ -2,7 +2,7 @@
   "$schema": "https://dl.viam.dev/module.schema.json",
   "module_id": "mattmacf:arm-waver",
   "visibility": "public",
-  "url": "",
+  "url": "https://github.com/mattmacf98/arm-waver",
   "description": "Modular generic service: waver",
   "models": [
     {
