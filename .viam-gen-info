@@ -1,0 +1,13 @@
+{
+  "module_name": "arm-waver",
+  "visibility": "public",
+  "namespace": "mattmacf",
+  "language": "python",
+  "resource_type": "service",
+  "resource_subtype": "generic",
+  "model_name": "waver",
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2026-03-29T13:05:15.997545Z",
+  "module_readme_link": "README.md"
+}
